@@ -4,7 +4,7 @@ I'm Kang, a DevOps engineer working in aerospace. With over 8 years in infrastru
 
 ## 🚀 Expertise
 
-I specialize in infrastructure as code and automation. I've built platforms from the ground up as a first DevOps hire, led a Terraform to OpenTofu migration, and run CI/CD for 20+ engineers across multiple teams.
+I specialize in infrastructure as code and automation. I've built platforms from the ground up as a first DevOps hire, led a Terraform to OpenTofu migration, and run CI/CD for 30+ engineers across multiple teams.
 
 My focus is making infrastructure boring in the best way: everything declarative, everything automated, and pipelines that stay green.
 
